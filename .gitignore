@@ -1,0 +1,41 @@
+# ===== Maven =====
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ===== Spring Boot =====
+*.jar
+*.war
+*.ear
+spring-shell.log
+
+# ===== IDEs =====
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+!*.code-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs =====
+logs/
+*.log
+*.log.*
+
+# ===== Upload temp storage =====
+uploads/
+uploads-test/
+
+# ===== Env / Secrets =====
+.env
+secrets/
