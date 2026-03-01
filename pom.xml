@@ -24,6 +24,7 @@
         <poi.version>5.2.5</poi.version>
         <opencsv.version>5.9</opencsv.version>
         <jsoup.version>1.17.2</jsoup.version>
+        <hypersistence.version>3.7.3</hypersistence.version>
     </properties>
 
     <dependencies>
@@ -96,6 +97,12 @@
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <optional>true</optional>
+        </dependency>
+        <!-- JSONB support (@Type JsonBinaryType) -->
+        <dependency>
+            <groupId>io.hypersistence</groupId>
+            <artifactId>hypersistence-utils-hibernate-63</artifactId>
+            <version>${hypersistence.version}</version>
         </dependency>
 
         <!-- ===== Testing ===== -->
