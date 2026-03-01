@@ -48,9 +48,4 @@ public class FileUploadController {
         return "redirect:/upload";
     }
 
-    /** Homepage — redirect to upload page. */
-    @GetMapping("/")
-    public String home() {
-        return "redirect:/upload";
-    }
 }

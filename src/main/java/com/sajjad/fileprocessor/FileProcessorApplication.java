@@ -8,5 +8,8 @@ public class FileProcessorApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(FileProcessorApplication.class, args);
+        System.out.println("===================================");
+        System.out.println("            App Started            ");
+        System.out.println("===================================");
     }
 }
